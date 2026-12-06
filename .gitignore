@@ -1,0 +1,25 @@
+﻿# Environnement virtuel
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Configuration locale
+.env
+.streamlit/secrets.toml
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
